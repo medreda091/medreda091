@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Reda%20Ait%20Smouguen&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=D%C3%A9veloppeur%20Full-Stack%20%C2%B7%20Data%20%C2%B7%20DevOps&descAlignY=56&descSize=17" alt="Reda Ait Smouguen"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Reda%20Ait%20Smouguen&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analyst%20%C2%B7%20Power%20BI%20%2F%20BI%20%C2%B7%20D%C3%A9veloppement&descAlignY=56&descSize=17" alt="Reda Ait Smouguen"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=2C5364&center=true&vCenter=true&width=700&lines=%C3%89tudiant+en+Master+1+Informatique+%C3%A0+Lyon+1;D%C3%A9veloppeur+Full-Stack+%7C+Data+%7C+DevOps;En+recherche+d%27alternance+%E2%80%94+France+enti%C3%A8re;Un+nouveau+projet+publi%C3%A9+chaque+jour+sur+ce+profil)](https://github.com/medreda091)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=2C5364&center=true&vCenter=true&width=700&lines=%C3%89tudiant+en+Master+1+Informatique+%C3%A0+Lyon+1;Data+Analyst+%7C+Power+BI+%2F+BI+%7C+D%C3%A9veloppement;Stage+de+4+%C3%A0+6+mois+d%C3%A8s+f%C3%A9vrier+2027+%E2%80%94+France+enti%C3%A8re;La+qualit%C3%A9+avant+la+quantit%C3%A9)](https://github.com/medreda091)
 
 ![Visites du profil](https://komarev.com/ghpvc/?username=medreda091&label=Visites%20du%20profil&color=2c5364&style=flat)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/reda-ait-smouguen-4b7b79200)
@@ -15,10 +15,10 @@
 ## 🙋 À propos de moi
 
 - 🎓 **Master 1 Informatique** à l'Université Claude Bernard Lyon 1 (2026-2027), après une Licence Informatique à Lyon 2
-- 💼 **Je recherche une alternance en informatique au sens large** : développement full-stack, data, DevOps — **mobile dans toute la France**
+- 💼 **Je recherche un stage de 4 à 6 mois, idéalement à partir de février 2027**, en priorité **Data Analyst / Power BI / Business Intelligence**, aussi développement applicatif, support applicatif et DevOps — **mobile dans toute la France**. Convention en cours de validation auprès de l'université
 - 🛠️ Je construis des projets complets et testés : API REST, pipelines de données, applications web, déploiements Docker / Kubernetes
-- 🚀 **Un nouveau projet réel est publié ici chaque jour** — code fonctionnel, tests et documentation, pas des squelettes
-- 🌱 En ce moment, j'approfondis : **PySpark · Databricks · Azure Data Factory · Power BI · IA générative**
+- 🚀 **La qualité avant la quantité** : chaque projet répond à un besoin concret, avec code fonctionnel, tests et documentation, pas des squelettes
+- 📊 Mon axe principal : **Power BI (Power Query, DAX), SQL et modélisation de données** ; j'approfondis aussi **PySpark · Databricks · Azure Data Factory**
 - 📫 Me contacter : **aitsmouguenreda@gmail.com**
 
 ---
@@ -77,6 +77,17 @@
 
 ## 🚀 Projets à la une
 
+**Business Intelligence / Power BI**
+
+| Projet | Stack | Ce que c'est |
+|---|---|---|
+| 📊 **[PilotageFinancierPowerBI](https://github.com/medreda091/PilotageFinancierPowerBI)** | Power BI · Power Query · DAX · SQL | Pilotage financier : modèle en étoile, mesures DAX et indicateurs de suivi |
+| 👥 **[AnalyseEffectifsPowerBI](https://github.com/medreda091/AnalyseEffectifsPowerBI)** | Power BI · Power Query · DAX · SQL | Analyse des effectifs sur 35 mois : masse salariale, absences et indicateurs RH |
+| 🎧 **[SuiviServiceClientPowerBI](https://github.com/medreda091/SuiviServiceClientPowerBI)** | Power BI · Power Query · DAX · SQL | Suivi de service client : volumes de tickets, délais et satisfaction |
+| 📦 **[SuiviStocksPowerBI](https://github.com/medreda091/SuiviStocksPowerBI)** | Power BI · Power Query · DAX · SQL | Suivi des stocks multi-entrepôts : ruptures, rotations et alertes |
+
+**Développement et DevOps**
+
 | Projet | Stack | Ce que c'est |
 |---|---|---|
 | 🎬 **[CatalogueFilms](https://github.com/medreda091/CatalogueFilms)** | Python · FastAPI · PostgreSQL · Docker | API de catalogue de films : notes, recherche, favoris et statistiques |
@@ -110,7 +121,7 @@
 [![Email](https://img.shields.io/badge/Email-aitsmouguenreda@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aitsmouguenreda@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-medreda091-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/medreda091)
 
-*Ouvert aux opportunités d'alternance partout en France — je réponds vite !*
+*À la recherche d'un stage de 4 à 6 mois dès février 2027, Data Analyst / Power BI / BI en priorité, partout en France — je réponds vite !*
 
 </div>
 
